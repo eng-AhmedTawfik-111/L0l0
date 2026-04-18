@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Property | Luxe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">Luxe<span>Estate</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="properties.html">Properties</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="add-property.html" class="btn">Add Property</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1 class="section-title">List a New Property</h1>
+    <div class="form-container">
+      <form>
+        <div class="form-group">
+          <label for="title">Property Title</label>
+          <input type="text" id="title" placeholder="e.g. Modern Downtown Loft">
+        </div>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div class="form-group">
+            <label for="price">Price ($)</label>
+            <input type="number" id="price" placeholder="500000">
+          </div>
+          <div class="form-group">
+            <label for="type">Property Type</label>
+            <select id="type">
+              <option>House</option>
+              <option>Apartment</option>
+              <option>Villa</option>
+              <option>Commercial</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem;">
+          <div class="form-group">
+            <label for="beds">Bedrooms</label>
+            <input type="number" id="beds" placeholder="3">
+          </div>
+          <div class="form-group">
+            <label for="baths">Bathrooms</label>
+            <input type="number" id="baths" placeholder="2">
+          </div>
+          <div class="form-group">
+            <label for="area">Area (sqft)</label>
+            <input type="number" id="area" placeholder="2000">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Full Address</label>
+          <input type="text" id="address" placeholder="123 Main St, City, State, ZIP">
+        </div>
+
+        <div class="form-group">
+          <label for="images">Upload Images</label>
+          <input type="file" id="images" multiple style="padding: 0.5rem; background: var(--bg-light); border: 1px dashed var(--text-muted); cursor: pointer;">
+        </div>
+
+        <div class="form-group">
+          <label for="desc">Property Description</label>
+          <textarea id="desc" rows="5" placeholder="Describe the property's features..."></textarea>
+        </div>
+
+        <button type="button" class="btn" style="width: 100%; font-size: 1.1rem; padding: 1rem;">Submit Listing</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 LuxeEstate. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
